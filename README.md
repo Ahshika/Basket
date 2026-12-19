@@ -94,7 +94,7 @@ source/                 the Basket app (Windows + Android)
   installer/            Inno Setup script (Windows installer)
   test/                 57 server/API tests (scale sales, FEFO & expiry, two cashiers, delivery to settlement…)
   test_visual/          screenshot tests (images above)
-license-maker/          owner-only tool that signs activation codes (needs the private key, not in this repo)
+license-maker/          owner-only tool that signs activation codes (kept on the owner's machine only; neither the tool nor its private key is in this repo)
 ```
 
 ## Build & run
